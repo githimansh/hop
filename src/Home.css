@@ -1,0 +1,126 @@
+﻿:root{--navy:#10261c;--cream:#fffaf3;--ink:#12231c;--gold:#be9045;--peach:#efc365}
+html{scroll-padding-top:124px}
+.mast{position:sticky;top:0;z-index:65}
+.topbar{background:#0d2016;color:white}
+.topbarActions a{display:flex;align-items:center;gap:6px;color:white;letter-spacing:0;font-size:12px;padding:0 12px}
+.topbarActions a+a{border-left:1px solid #fff6}
+.topbarActions{gap:0}
+.topbar svg{width:13px;height:13px}
+.nav{background:var(--cream);position:relative}
+.hero{align-items:center;height:auto;min-height:690px;background:#101a20}
+.hero>img{left:auto;right:0;width:62%;object-position:center 22%;filter:brightness(.73) saturate(.8)}
+.hero:after{background:linear-gradient(90deg,#101b21 38%,#101b21a6 57%,transparent),linear-gradient(0deg,#081314aa,transparent)}
+.heroContent{padding:70px 0 105px}
+.hero .eyebrow{color:white;letter-spacing:.26em;max-width:200px}
+.hero .eyebrow:after{display:block;content:'';width:38px;height:2px;background:#ebcc76;margin:18px 0}
+.hero h1{font-size:clamp(48px,6vw,92px);line-height:1.03}
+.hero em{color:#ffde8b}
+.heroActions .btn{background:#0003;border:1px solid #ffdf91;border-radius:8px;letter-spacing:-.02em;text-transform:none;font-size:14px;padding:13px;color:white}
+.heroActions .light{background:#ffe8b5;color:#102419}
+.heroActions .btn:nth-child(2){background:#324213ac}
+.heroActions svg{width:20px;height:20px}
+.heroActions svg:last-child{width:15px}
+.heroMeta{margin-top:46px;letter-spacing:0;font-size:14px;text-transform:none;line-height:1.25;gap:0}
+.heroMeta span{display:flex;align-items:center;gap:10px;padding-right:28px}
+.heroMeta span+span{border-left:1px solid #fff8;padding-left:28px}
+.heroMeta span:before{display:none}
+.heroMeta svg{color:#efbd51;width:26px;height:26px}
+.wave{position:absolute;bottom:-1px;left:0;width:100%;height:55px;z-index:2}
+.why{text-align:center;padding:30px 8px 0;background:var(--cream)}
+.why div{font-size:11px;text-transform:uppercase;letter-spacing:.25em;font-weight:600}
+.why div:before,.why div:after{content:'';display:inline-block;vertical-align:middle;width:40px;height:1px;background:var(--gold);margin:0 12px}
+.why h2{font-size:clamp(18px,5.05vw,46px);margin:12px auto 0;letter-spacing:-.04em}
+.why span{font-size:32px;color:#936729}
+.featureBand{background:var(--cream)}
+.floatingActions{top:45%;bottom:auto;right:0;transform:translateY(-50%);background:#ffffff30;padding:5px;border-radius:14px 0 0 14px;gap:6px}
+.floatingActions a{position:static;width:42px;height:42px;display:grid;place-items:center;border:0;color:white;border-radius:11px}
+.floatingActions .whatsapp{order:-1;background:#00a922}
+.callFloat{background:linear-gradient(130deg,#a57316,#ffbf22)}
+.ig{order:2;background:linear-gradient(30deg,#ff9726,#ed1846,#932ccd)}
+#gallery{background:#f7f1e7;text-align:center}
+.filters{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin:28px auto}
+.filters button{padding:11px 18px;border:1px solid #c9b89b;border-radius:25px;background:transparent;cursor:pointer;color:var(--navy);font-weight:600}
+.filters button[aria-pressed=true],.filters button:hover{background:var(--navy);color:white}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.tiles button{border:none;background:#15271f;position:relative;isolation:isolate;color:white;padding:0;overflow:hidden;border-radius:15px;text-align:left;cursor:pointer;min-height:270px}
+.tiles button:first-child{grid-column:span 2}
+.tiles img,.tiles button:after{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .55s}
+.tiles button:after{content:'';background:linear-gradient(transparent 35%,#04150ef2);z-index:-1}
+.tiles button:hover img{transform:scale(1.06)}
+.tiles svg{position:absolute;right:14px;top:14px;background:#10221cbf;border-radius:50%;padding:10px;width:40px;height:40px}
+.tiles span{position:absolute;bottom:20px;left:20px;font:500 23px var(--serif)}
+.tiles small{display:block;font:600 10px var(--sans);color:#ffdf97;letter-spacing:.18em;text-transform:uppercase;margin-bottom:5px}
+#gallery dialog{background:#09140f;color:white;width:100%;height:100dvh;max-width:none;max-height:none;border:none;padding:0}
+#gallery dialog[open]{display:grid;grid-template-rows:60px 1fr 70px}
+#gallery dialog>button{justify-self:end}
+#gallery dialog button{width:56px;border:0;color:white;background:none;cursor:pointer}
+#gallery dialog div{display:flex;justify-content:space-between;align-items:center}
+#gallery dialog video,#gallery dialog img{width:100%;height:calc(100dvh - 130px);object-fit:contain}
+body:has(dialog[open]){overflow:hidden}
+@media(max-width:960px){
+.topbar{flex-direction:column;gap:5px;padding:6px 0;font-size:9px}
+.heroActions{display:grid;grid-template-columns:1fr 1.1fr;max-width:440px}
+.hero>img{width:78%;object-position:center 5%}
+.hero:after{background:linear-gradient(90deg,#101b21 22%,#101b21b0 52%,#101b2122),linear-gradient(0deg,#081314aa,transparent)}
+.tiles{grid-template-columns:1fr 1fr}
+.navinner{gap:8px}.navlinks{gap:9px}.brand{min-width:0}
+}
+@media(max-width:700px){
+.topbar{font-size:clamp(7px,2.25vw,10px);letter-spacing:.04em}
+.topbarActions a{font-size:11px;min-height:20px}
+.nav{height:60px}.navinner{width:94%}.navlinks{top:60px}
+.brand strong{font-size:clamp(16px,5vw,21px);font-weight:bold}
+.brand small{font-size:clamp(7px,2.15vw,10px);color:var(--navy)}
+.menuToggle{border:1px solid var(--gold);border-radius:7px;font-size:14px;text-transform:none;letter-spacing:0}
+.hero{height:auto;min-height:0;max-height:none}
+.heroContent{width:88%;padding:clamp(50px,16vw,82px) 0 clamp(75px,22vw,100px)}
+.hero .eyebrow{width:150px;font-size:10px;line-height:1.5}
+.hero h1{font-size:clamp(35px,11vw,70px);margin:16px 0 18px}
+.hero p{width:80%;font-size:clamp(13px,3.65vw,17px);line-height:1.5;margin-bottom:24px}
+.heroActions{width:94%;gap:10px}
+.heroActions .btn{font-size:clamp(10px,2.8vw,14px);padding:9px 3px;gap:5px;min-height:42px}
+.heroActions svg{width:17px;height:17px}
+.heroActions svg:last-child{width:12px}
+.heroMeta{justify-content:space-between;flex-wrap:nowrap;margin-top:46px;font-size:clamp(10px,2.85vw,14px)}
+.heroMeta span{padding:0;gap:7px}
+.heroMeta span+span{padding-left:5vw}
+.heroMeta svg{width:22px}
+.wave{height:34px}
+.why{padding-top:22px}
+.floatingActions{gap:5px;padding:4px;top:44%}
+.floatingActions a{width:34px;height:34px;border-radius:9px}
+.floatingActions svg,.floatingActions .waIcon,.floatingActions .callFloat svg{width:20px;height:20px}
+.filters{gap:6px}.filters button{font-size:12px;padding:10px 13px}
+.tiles{gap:10px}.tiles button{min-height:200px}.tiles span{font-size:17px;left:12px;bottom:14px}.tiles small{font-size:9px}
+.tiles svg{right:9px;top:9px;width:34px;height:34px;padding:8px}
+}
+.why h2,#gallery h2{font-family:var(--serif);font-weight:500}
+@media(max-width:700px){
+.hero>img{height:100%;object-position:center 85%}
+.hero p{width:82%;font-size:clamp(13px,3.55vw,17px);text-wrap:pretty}
+.hero h1{font-size:clamp(35px,11.45vw,70px)}
+}
+
+.why,.why h2,.featureBand .feature h3,.featureBand .feature p{color:#000}
+.featureBand .featureIcon{background:#f7edda;color:#835c22;border-color:#d8b87b}
+.floatingActions{top:50%;right:14px;padding:0;gap:10px;background:none}
+.floatingActions a{width:46px;height:46px;border-radius:50%;border:2px solid white;box-shadow:0 3px 13px #101a2036;transition:transform .2s}
+.floatingActions a:hover,.floatingActions a:focus-visible{transform:translateX(-4px)}
+.floatingActions .whatsapp{background:#098946}
+.floatingActions .callFloat{background:#13382c}
+.floatingActions .ig{background:linear-gradient(35deg,#ffae32,#dd2358 48%,#7434ba)}
+.floatingActions .callFloat svg,.floatingActions .ig svg{width:22px;height:22px;fill:none;stroke-width:2}
+.floatingActions .whatsapp .waIcon{width:29px;height:29px}
+dialog.welcomeCard{position:fixed;inset:0;margin:auto;padding:0;border:0;width:min(430px,92vw);max-height:92dvh;overflow:auto;border-radius:18px;color:#101e17}
+.welcomeCard::backdrop{background:#091711a8;backdrop-filter:blur(4px)}
+.welcomeCard .welcomeClose{display:grid;place-items:center;padding:0;color:white;background:#091711a8}
+.welcomeCard .welcomeSkip{font-size:13px;color:#36453d;cursor:pointer;padding:7px}
+.welcomeChoiceIcon{color:#153b2a}
+@media(max-width:700px){
+.floatingActions{right:10px;gap:7px}
+.floatingActions a{width:40px;height:40px}
+.floatingActions .callFloat svg,.floatingActions .ig svg{width:19px;height:19px}
+.floatingActions .whatsapp .waIcon{width:25px;height:25px}
+.featureBand .featureRow{padding-right:42px}
+}
+

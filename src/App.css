@@ -1,0 +1,96 @@
+/* Hop To It! Restro & Hotel — application styles */
+:root{--ink:#202b35;--navy:#273d50;--blue:#405d73;--cream:#f7f4ee;--paper:#fffdfa;--peach:#e9b99f;--muted:#6c747b;--line:#e7e1d8;--gold:#c59a62;--serif:'Playfair Display',Georgia,serif;--sans:'DM Sans',Arial,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:86px}body{margin:0;background:var(--cream);color:var(--ink);font:15px/1.7 var(--sans)}a{color:inherit;text-decoration:none}button,input,textarea{font:inherit}button,a{-webkit-tap-highlight-color:transparent}img{max-width:100%;display:block}button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--gold);outline-offset:3px}.container{width:min(1160px,calc(100% - 44px));margin:auto}.eyebrow{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:700}.section{padding:92px 0}.section h2{font:500 clamp(34px,5vw,56px)/1.12 var(--serif);margin:8px 0 18px;letter-spacing:-.025em}.lead{color:var(--muted);max-width:620px}.topbar{background:#1f3344;color:#e8e2d8;text-align:center;font-size:11px;letter-spacing:.13em;padding:8px 12px}.nav{height:78px;position:sticky;top:0;z-index:30;background:rgba(247,244,238,.94);backdrop-filter:blur(14px);border-bottom:1px solid rgba(39,61,80,.1)}.navinner{height:100%;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:12px;min-width:220px}.brandmark{width:42px;height:42px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--navy);font:600 18px var(--serif)}.brand strong{display:block;font:600 17px var(--serif);letter-spacing:.05em}.brand small{display:block;font-size:9px;letter-spacing:.19em;color:var(--muted);text-transform:uppercase}.navlinks{display:flex;align-items:center;gap:27px;font-size:12px;font-weight:600;color:#394b59}.navlinks a:hover{color:#b27d4b}.navcta,.btn{border:0;border-radius:3px;background:var(--navy);color:white;padding:13px 21px;font-size:11px;letter-spacing:.13em;text-transform:uppercase;font-weight:700;display:inline-flex;align-items:center;justify-content:center;gap:9px;cursor:pointer;transition:.2s}.navcta:hover,.btn:hover{background:#172c3d;transform:translateY(-2px)}.btn.light{background:var(--peach);color:#263846}.btn.outline{background:transparent;border:1px solid rgba(255,255,255,.6);color:white}.btn.outline.dark{border-color:#b8c1c7;color:var(--navy)}.menuToggle{display:none;border:1px solid var(--line);background:transparent;border-radius:3px;padding:9px 12px;color:var(--navy)}
+.hero{min-height:660px;height:min(790px,calc(100svh - 100px));position:relative;display:flex;align-items:flex-end;color:white;overflow:hidden;background:#263b4d}.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:28% center;filter:brightness(.72)}.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(15,29,40,.78),rgba(15,29,40,.18) 75%),linear-gradient(0deg,rgba(10,20,28,.62),transparent 60%)}.heroContent{position:relative;z-index:1;padding:0 0 94px}.hero .eyebrow{color:#f0c7a9}.hero h1{font:500 clamp(54px,9vw,104px)/.99 var(--serif);max-width:780px;margin:16px 0 22px;letter-spacing:-.04em}.hero p{max-width:520px;color:#f2eee9;font-size:17px;margin:0 0 30px}.heroActions{display:flex;gap:10px;flex-wrap:wrap}.heroActions .btn{padding:12px 15px;font-size:10px}.heroMeta{display:flex;gap:30px;margin-top:58px;color:#f2eee9;font-size:11px;letter-spacing:.12em;text-transform:uppercase}.heroMeta span:before{content:'✦';color:var(--peach);margin-right:9px}
+.introGrid,.contactGrid,.menuGrid,.hallGrid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}.imageFrame{position:relative;min-height:420px}.imageFrame img{width:100%;height:440px;object-fit:cover}.imageFrame:after{content:'';position:absolute;inset:18px -18px -18px 18px;border:1px solid var(--gold);z-index:-1}.introCopy p{color:var(--muted)}.statline{display:flex;gap:34px;margin-top:28px;padding-top:22px;border-top:1px solid var(--line)}.statline strong{font:500 28px var(--serif);display:block;color:var(--navy)}.statline small{color:var(--muted);font-size:10px;letter-spacing:.12em;text-transform:uppercase}
+.featureBand{background:var(--navy);color:white;padding:56px 0}.featureRow{display:grid;grid-template-columns:repeat(3,1fr);gap:30px}.feature{display:flex;gap:16px;align-items:flex-start}.featureIcon{width:44px;height:44px;flex:0 0 44px;border:1px solid rgba(233,185,159,.6);border-radius:50%;display:grid;place-items:center;color:var(--peach);font-size:20px}.feature h3{font:500 20px var(--serif);margin:0 0 5px}.feature p{margin:0;color:#c8d0d5;font-size:13px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:34px}.card{background:var(--paper);box-shadow:0 10px 35px rgba(29,45,58,.07);overflow:hidden}.card img{width:100%;height:230px;object-fit:cover;transition:transform .6s}.card:hover img{transform:scale(1.04)}.cardBody{padding:23px}.card h3{font:500 25px var(--serif);margin:0 0 7px}.card p{color:var(--muted);font-size:13px;margin:0 0 18px}.price{font:500 25px var(--serif);color:var(--navy);margin:12px 0}.cardBody .btn{width:100%}
+.darkSection{background:var(--navy);color:#f7f4ee}.darkSection .lead{color:#c7d0d6}.menuGrid{grid-template-columns:.8fr 1.2fr;gap:60px}.menuVisual img{width:100%;height:500px;object-fit:cover}.menuPanel{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);padding:28px}.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 20px}.tabs button{border:1px solid rgba(233,185,159,.45);background:transparent;color:#f7f4ee;padding:8px 13px;border-radius:30px;font-size:11px;cursor:pointer}.tabs button[aria-selected=true]{background:var(--peach);color:#253746;border-color:var(--peach)}.menuList{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:1fr 1fr;column-gap:28px}.menuList li{display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid rgba(255,255,255,.15);padding:11px 0;font-size:13px}.menuList b{color:#f1c7a9;white-space:nowrap}.menuNote{font-size:11px;color:#c7d0d6;margin:18px 0 0}
+.hallGrid{grid-template-columns:1fr 1fr}.hallMedia img{width:100%;height:280px;object-fit:cover}.hallMedia video{width:100%;margin-top:14px;max-height:300px;background:#172c3d}.galleryGrid{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin-top:32px}.galleryGrid button{padding:0;border:0;background:none;overflow:hidden;cursor:zoom-in}.galleryGrid img{width:100%;height:260px;object-fit:cover;transition:transform .5s}.galleryGrid button:hover img{transform:scale(1.06)}.galleryGrid button:nth-child(2),.galleryGrid button:nth-child(7){grid-row:span 1}.galleryGrid button:nth-child(1){grid-column:span 2}.galleryGrid button:nth-child(1) img{height:260px}
+.faqs{max-width:850px;margin:30px auto 0}.faqs details{border-bottom:1px solid var(--line);padding:18px 0}.faqs summary{cursor:pointer;list-style:none;font:500 19px var(--serif);display:flex;justify-content:space-between;gap:20px}.faqs summary:after{content:'+';font:400 22px var(--sans);color:var(--gold)}.faqs details[open] summary:after{content:'−'}.faqs details p{color:var(--muted);max-width:700px}
+.contactSection{background:#e9edf0}.contactGrid{grid-template-columns:.9fr 1.1fr}.contactDetails p{color:#596975}.contactDetails a{color:var(--navy);font-weight:700}.contactForm{background:#fffdfa;padding:30px;box-shadow:0 15px 40px rgba(29,45,58,.08);display:grid;gap:13px}.contactForm label{font-size:11px;font-weight:700;color:#51606b;letter-spacing:.06em}.contactForm input,.contactForm textarea{width:100%;border:1px solid #d9dfe2;background:#fff;padding:13px 14px;margin-top:5px;border-radius:2px;color:var(--ink)}.contactForm textarea{resize:vertical}.contactForm .btn{width:100%;margin-top:5px}.fineprint{font-size:10px;color:#79838a}
+.footer{background:#1c3040;color:#dce2e5;padding:48px 0 22px}.footerGrid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px}.footer p,.footer a{font-size:12px;color:#bdc8ce}.footer h4{font:500 19px var(--serif);color:white;margin:0 0 12px}.footerLinks{display:grid;gap:8px}.copyright{border-top:1px solid rgba(255,255,255,.14);margin-top:30px;padding-top:18px;font-size:10px;color:#9eacb5;display:flex;justify-content:space-between;gap:12px}
+.whatsapp{position:fixed;right:22px;bottom:22px;z-index:50;display:flex;align-items:center;gap:10px;background:#20b85a;color:white;border-radius:50px;padding:13px 19px;box-shadow:0 8px 28px rgba(0,0,0,.22);font-size:12px;font-weight:700;letter-spacing:.04em}.waIcon{font-size:21px;line-height:1}.modal{position:fixed;inset:0;background:rgba(13,24,33,.94);z-index:80;display:grid;place-items:center;padding:22px}.modal img{max-width:min(100%,1000px);max-height:86vh;object-fit:contain}.modal button{position:absolute;top:20px;right:20px;border:1px solid #fff;background:transparent;color:white;padding:10px 14px;cursor:pointer}
+@media(max-width:900px){.navlinks{gap:15px}.navlinks a{font-size:11px}.navcta{padding:11px 14px}.introGrid,.contactGrid,.menuGrid,.hallGrid{gap:36px}.galleryGrid{grid-template-columns:repeat(3,1fr)}.cards{gap:15px}.card img{height:190px}}
+@media(max-width:700px){html{scroll-padding-top:70px}.container{width:min(100% - 32px,560px)}.topbar{font-size:9px;letter-spacing:.08em}.nav{height:68px}.brand{min-width:0}.brandmark{width:38px;height:38px}.brand strong{font-size:15px}.menuToggle{display:block}.navlinks{display:none;position:absolute;top:68px;left:0;right:0;background:var(--cream);padding:12px 22px 22px;border-bottom:1px solid var(--line);box-shadow:0 14px 25px rgba(0,0,0,.08);flex-direction:column;align-items:stretch;gap:0}.navlinks.open{display:flex}.navlinks a{padding:12px 0;border-bottom:1px solid var(--line);font-size:12px}.navcta{display:none}.hero{height:calc(88svh - 68px);min-height:590px}.hero>img{object-position:57% center}.heroContent{padding-bottom:48px}.hero h1{font-size:clamp(52px,15vw,76px)}.hero p{font-size:14px;max-width:360px}.heroActions{gap:8px}.heroActions .btn{font-size:9px;padding:11px 12px;letter-spacing:.09em}.hero>img{object-position:left center}.hero .eyebrow{font-size:9px;letter-spacing:.17em}.heroMeta{gap:14px;flex-wrap:wrap;margin-top:34px;font-size:9px}.section{padding:66px 0}.section h2{font-size:38px}.introGrid,.contactGrid,.menuGrid,.hallGrid{grid-template-columns:1fr;gap:30px}.introGrid .imageFrame{order:-1}.imageFrame{min-height:0;margin:0 10px 12px 0}.imageFrame img{height:320px}.statline{gap:20px}.featureBand{padding:36px 0}.featureRow{grid-template-columns:1fr;gap:24px}.cards{grid-template-columns:1fr;gap:18px}.card img{height:240px}.menuVisual img{height:300px}.menuPanel{padding:18px}.menuList{grid-template-columns:1fr}.hallMedia{order:-1}.galleryGrid{grid-template-columns:repeat(2,1fr);gap:9px}.galleryGrid button:nth-child(1){grid-column:span 2}.galleryGrid img,.galleryGrid button:nth-child(1) img{height:190px}.contactForm{padding:20px}.footerGrid{grid-template-columns:1fr;gap:26px}.copyright{flex-direction:column}.whatsapp{right:14px;bottom:calc(14px + env(safe-area-inset-bottom));padding:12px 15px}.whatsapp span:last-child{display:none}.modal{padding:12px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+/* First-visit mobile welcome sheet */
+.welcomeOverlay{position:fixed;inset:0;z-index:100;background:rgba(13,25,35,.72);backdrop-filter:blur(7px);display:flex;align-items:center;justify-content:center;padding:22px;animation:welcomeFade .25s ease}
+.welcomeCard{position:relative;width:min(100%,430px);overflow:hidden;border-radius:18px;background:#fffdfa;box-shadow:0 25px 90px rgba(0,0,0,.35);animation:welcomeRise .32s cubic-bezier(.2,.8,.2,1)}
+.welcomeHero{height:158px;position:relative;background:#263d50;overflow:hidden}
+.welcomeHero img{width:100%;height:100%;object-fit:cover;filter:brightness(.53)}
+.welcomeHero:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(18,35,48,.7),transparent 80%)}
+.welcomeHeroText{position:absolute;z-index:1;left:23px;right:55px;bottom:17px;color:white}
+.welcomeHeroText small{display:block;color:#f0c5a6;font-size:9px;letter-spacing:.2em;text-transform:uppercase;font-weight:700}
+.welcomeHeroText strong{display:block;font:500 27px/1.12 var(--serif);margin-top:5px}
+.welcomeClose{position:absolute;z-index:3;right:13px;top:13px;width:34px;height:34px;border:1px solid rgba(255,255,255,.65);border-radius:50%;background:rgba(20,35,45,.45);color:white;font-size:19px;cursor:pointer}
+.welcomeBody{padding:21px 22px 23px}
+.welcomeIntro{font-size:12px;color:#69747b;margin:0 0 15px}
+.welcomeChoices{display:grid;gap:9px}
+.welcomeChoice{display:flex;align-items:center;gap:13px;width:100%;padding:12px 13px;text-align:left;border:1px solid #e9e2d9;border-radius:10px;background:#fff;color:var(--ink);cursor:pointer;transition:transform .18s,border-color .18s,background .18s}
+.welcomeChoice:hover{transform:translateY(-1px);border-color:#c69a6d;background:#fbf6ef}
+.welcomeChoiceIcon{width:39px;height:39px;flex:0 0 39px;border-radius:9px;background:#f2e8dc;color:#344c5d;display:grid;place-items:center;font-size:19px}
+.welcomeChoiceCopy{flex:1;min-width:0}
+.welcomeChoiceCopy strong{display:block;font:600 15px var(--serif)}
+.welcomeChoiceCopy small{display:block;color:#788087;font-size:10px;line-height:1.4;margin-top:2px}
+.welcomeArrow{font-size:18px;color:#b18559}
+.welcomeSkip{display:block;margin:13px auto 0;border:0;background:transparent;color:#788087;font-size:10px;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+@keyframes welcomeFade{from{opacity:0}to{opacity:1}}
+@keyframes welcomeRise{from{opacity:0;transform:translateY(18px) scale(.98)}to{opacity:1;transform:translateY(0) scale(1)}}
+@media(max-width:700px){.welcomeOverlay{align-items:flex-end;padding:0;background:rgba(13,25,35,.68)}.welcomeCard{width:100%;max-width:none;border-radius:19px 19px 0 0;padding-bottom:env(safe-area-inset-bottom);animation:welcomeRise .3s ease}.welcomeHero{height:142px}.welcomeBody{padding:18px 18px 17px}.welcomeHeroText{left:19px;bottom:14px}.welcomeHeroText strong{font-size:25px}.welcomeIntro{margin-bottom:12px}.welcomeChoices{gap:8px}.welcomeChoice{padding:10px 11px}.welcomeChoiceIcon{width:36px;height:36px;flex-basis:36px}}
+@media(prefers-reduced-motion:reduce){.welcomeOverlay,.welcomeCard{animation:none}}
+
+/* Header contact actions and fixed mobile quick-contact controls */
+.topbar{display:flex;align-items:center;justify-content:center;gap:18px;position:relative}
+.topbarActions{display:inline-flex;align-items:center;gap:14px}
+.topbarActions a{color:#f2c8a9;font-weight:700;letter-spacing:.08em;white-space:nowrap}
+.topbarActions a:hover{color:#fff}
+.brandPhone{font-size:10px!important;letter-spacing:.1em!important;color:#b17c50!important;margin-top:2px}
+.brandPhone a{color:inherit}
+.floatingActions{position:fixed;right:18px;bottom:18px;z-index:55;display:flex;align-items:center;gap:10px}
+.whatsapp,.callFloat{width:54px;height:54px;display:grid;place-items:center;border-radius:50%;padding:0;box-shadow:0 8px 25px rgba(0,0,0,.24);transition:transform .2s,box-shadow .2s}
+.whatsapp{background:#20b85a;color:white}
+.callFloat{background:#263f52;color:white;border:2px solid #fff}
+.whatsapp:hover,.callFloat:hover{transform:translateY(-3px);box-shadow:0 12px 30px rgba(0,0,0,.3)}
+.whatsapp .waIcon{width:29px;height:29px;fill:currentColor}
+.callFloat svg{width:24px;height:24px;fill:currentColor}
+@media(max-width:700px){
+ .topbar{min-height:27px;padding:5px 8px;font-size:8px;letter-spacing:.055em;gap:7px;flex-wrap:wrap;line-height:1.35}
+ .topbarActions{gap:10px}
+ .topbarActions a{font-size:8px}
+ .nav{height:76px}
+ .navinner{gap:8px}
+ .brand{gap:8px}
+ .brandmark{width:36px;height:36px;flex:0 0 36px}
+ .brand strong{font-size:14px;line-height:1.25}
+ .brand small{font-size:8px;letter-spacing:.12em;line-height:1.45}
+ .brandPhone{font-size:9px!important;letter-spacing:.08em!important}
+ .menuToggle{padding:8px 10px;font-size:12px}
+ .navlinks{top:76px}
+ .hero{height:calc(82svh - 76px);min-height:550px;max-height:690px;align-items:flex-start}
+ .hero>img{object-position:center center}
+ .heroContent{padding:32px 0 40px}
+ .hero .eyebrow{margin:0;font-size:8px;letter-spacing:.14em}
+ .hero h1{margin:12px 0 16px;font-size:clamp(48px,13.5vw,68px)}
+ .hero p{margin-bottom:20px}
+ .heroMeta{margin-top:25px}
+ .floatingActions{right:13px;bottom:calc(13px + env(safe-area-inset-bottom));gap:9px}
+ .whatsapp,.callFloat{width:49px;height:49px}
+ .whatsapp .waIcon{width:27px;height:27px}
+}
+
+/* Official Hop To It logo asset and social profile */
+.brandmark{overflow:hidden;background:#fff}
+.brandmark img{width:100%;height:100%;object-fit:cover;border-radius:50%}
+.footerBrandmark{border-color:rgba(255,255,255,.55)}
+.topbarActions a:hover{text-decoration:underline;text-underline-offset:3px}
+.floatingActions{flex-direction:column;gap:9px}
+.whatsapp span:last-child{display:none}
+@media(max-width:700px){
+ .topbarActions{gap:8px}
+ .topbarActions a{font-size:7.5px}
+ .floatingActions{flex-direction:column;gap:8px}
+}
+
+

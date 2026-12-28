@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.work/
+.npm-cache/
+*.zip
+/features.jpg
+/mobile.jpg
+/welcome.jpg
